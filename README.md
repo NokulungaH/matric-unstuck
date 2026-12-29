@@ -2,12 +2,12 @@
 
 Live site: https://nokulungah.github.io/matric-unstuck/
 
-Matric (Grade 12, CAPS) Mathematics and CAT explained in plain English. Plain HTML, CSS and JavaScript with no build step.
+Matric (Grade 12, CAPS) Mathematics, CAT and Physical Sciences explained in plain English. Plain HTML, CSS and JavaScript with no build step.
 
-- `js/maths.js`, `js/cat.js`: all lessons
+- `js/maths.js`, `js/cat.js`, `js/science.js`: all lessons
 - `js/widgets.js`: the interactive pictures
 - `js/app.js`: pages, search, quizzes and the word list (`WORDS`)
-- `sw.js`: keeps an offline copy. Raise the number in `unstuck-2` when files are added or removed.
+- `sw.js`: keeps an offline copy. Raise the number in `unstuck-3` when files are added or removed.
 - `vendor/katex/`: draws the maths (MIT licence). Fonts in `assets/fonts/` use the SIL Open Font License.
 
 ## Add a subject
