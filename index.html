@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>Unstuck</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Matric Maths and CAT explained in plain English, with pictures you can play with. Free.">
+<meta property="og:title" content="Unstuck: matric Maths and CAT in plain English">
+<meta property="og:description" content="Tricky Grade 12 ideas, explained the way a friend would. Free.">
+<meta name="theme-color" content="#ff9ec4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><a class="logo" href="#home">Unstuck</a><nav aria-label="Main"><a href="#maths">Maths</a><a href="#cat">CAT</a><a href="#words">Words</a></nav></header>
+<main>
+  <div id="homepage">
+    <section class="hero field">
+      <div><h1>Matric Maths and CAT, in plain English</h1><p>Short explanations, everyday examples and pictures you can move. No big words without a translation.</p>
+        <label for="find">What are you stuck on?</label><input id="find" type="search" autocomplete="off" placeholder="Try log, VLOOKUP or tangent"><div id="hits" aria-live="polite"></div></div>
+      <div class="string"><svg viewBox="0 0 640 386" aria-hidden="true"><path id="strs"/><path id="str"/></svg><label for="untangle">Pull to untangle<input id="untangle" type="range" min="0" max="100" value="42"></label></div>
+    </section>
+    <section class="band" id="carry" hidden></section>
+    <div id="subs"></div>
+    <section class="band how"><h2>How each page works</h2><div><p><b>The short version</b>One or two sentences you can remember in the exam.</p><p><b>Something to play with</b>Move a slider and see what changes.</p><p><b>One worked example</b>Step by step, with the reason for every step.</p><p><b>Where marks slip away</b>The mistakes to look out for.</p></div></section>
+  </div>
+  <div id="subject" hidden></div><div id="lesson" hidden></div><div id="quiz" hidden></div>
+  <div id="wordpage" hidden><section class="band field"><h1>Big words, small meanings</h1><p>The exam uses these. Here is what they are trying to say.</p></section><section class="band"><dl id="wordlist"></dl></section></div>
+</main>
+<footer><b>Unstuck</b><p>A free study aid for Grade 12s who follow the CAPS curriculum. It is not an official Department of Basic Education site, so use it with your textbook, your teacher and <a href="https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations.aspx">past papers</a>.</p><p>No accounts, ads or tracking. Your progress is saved only on this device.</p></footer>
+<script>const SUBJECTS = [];</script>
+<script src="vendor/katex/katex.min.js"></script><script src="js/maths.js"></script><script src="js/cat.js"></script><script src="js/widgets.js"></script><script src="js/app.js"></script>
+</body>
+</html>
