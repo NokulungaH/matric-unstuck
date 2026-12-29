@@ -1,6 +1,6 @@
 // Mathematics. See README.md for the lesson format. $...$ is maths, <mark> is the highlighter.
 SUBJECTS.push({ id: 'maths', math: true, name: 'Mathematics', blurb: 'The two papers, topic by topic. Bars show roughly how many of the 150 marks each topic carries.',
-note: 'Marks can move by about 3 either way. They follow the 2021 exam guidelines, so check the current one with your teacher.',
+note: 'The marks come from the <a href="https://www.education.gov.za/2021Grade12ExamGuidelines.aspx">2021 exam guidelines</a> of the Department of Basic Education. They apply up to the May/June 2027 exams. New ones are expected after that, so ask your teacher which version your year uses.',
 papers: [{ t: 'Paper 1', topics: [['algebra', 'Algebra, equations and inequalities', 25], ['patterns', 'Patterns and sequences', 25], ['finance', 'Finance, growth and decay', 15], ['functions', 'Functions and graphs', 35], ['calculus', 'Differential calculus', 35], ['probability', 'Counting and probability', 15]] },
 { t: 'Paper 2', topics: [['stats', 'Statistics and regression', 20], ['analytic', 'Analytical geometry', 40], ['trig', 'Trigonometry', 50], ['euclid', 'Euclidean geometry', 40]] }],
 lessons: [

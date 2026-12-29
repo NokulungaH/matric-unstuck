@@ -7,7 +7,7 @@ Matric (Grade 12, CAPS) Mathematics, CAT and Physical Sciences explained in plai
 - `js/maths.js`, `js/cat.js`, `js/science.js`: all lessons
 - `js/widgets.js`: the interactive pictures
 - `js/app.js`: pages, search, quizzes and the word list (`WORDS`)
-- `sw.js`: keeps an offline copy. Raise the number in `unstuck-3` when files are added or removed.
+- `sw.js`: keeps an offline copy. Raise the number in `unstuck-4` when files are added or removed.
 - `vendor/katex/`: draws the maths (MIT licence). Fonts in `assets/fonts/` use the SIL Open Font License.
 
 ## Add a subject
@@ -19,6 +19,8 @@ A lesson: `id`, `topic` (from `papers`), `t` title, `q` the question a learner w
 The one-page summaries are built from the lessons (`summary` in `js/app.js`), so they update by themselves. After adding lessons, check that each topic still fits on one A4 page.
 
 Subjects with maths notation set `math: true`. Then `$...$`, formulas and worked steps are drawn as maths.
+
+Marks per topic come from the 2021 DBE exam guidelines, which apply up to the May/June 2027 exams. Update them, and the `note` of each subject, when the new guidelines come out.
 
 ## Publish
 

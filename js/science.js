@@ -1,7 +1,7 @@
 // Physical Sciences. Paper 1 is Physics, Paper 2 is Chemistry.
-SUBJECTS.push({ id: 'science', math: true, name: 'Physical Sciences', blurb: 'Paper 1 is Physics and Paper 2 is Chemistry. Each one counts 150 marks.',
-note: 'Definitions carry easy marks, but only if the key words are there. Learn them from the list in your exam guideline.',
-papers: [{ t: 'Paper 1: Physics', topics: [['mech', 'Mechanics'], ['waves', 'Waves: the Doppler effect'], ['elec', 'Electricity and magnetism'], ['matter', 'Light and matter']] }, { t: 'Paper 2: Chemistry', topics: [['quant', 'Quantities in chemistry'], ['organic', 'Organic chemistry'], ['change', 'Rates and equilibrium'], ['react', 'Acids, bases and electrochemistry']] }],
+SUBJECTS.push({ id: 'science', math: true, name: 'Physical Sciences', blurb: 'Paper 1 is Physics and Paper 2 is Chemistry. Bars show roughly how many of the 150 marks each topic carries.',
+note: 'Definitions carry easy marks, but only if the key words are there. Learn them from the list in your exam guideline. The marks come from the <a href="https://www.education.gov.za/2021Grade12ExamGuidelines.aspx">2021 exam guidelines</a> of the Department of Basic Education. They apply up to the May/June 2027 exams. New ones are expected after that, so ask your teacher which version your year uses.',
+papers: [{ t: 'Paper 1: Physics', topics: [['mech', 'Mechanics', 65], ['waves', 'Waves: the Doppler effect', 15], ['elec', 'Electricity and magnetism', 55], ['matter', 'Light and matter', 15]] }, { t: 'Paper 2: Chemistry', n: 'Chemical change carries 92 marks in total: quantities, rates and equilibrium, acids and bases, and electrochemistry. The guideline does not split those 92 marks any further.', topics: [['organic', 'Organic chemistry', 58], ['quant', 'Quantities in chemistry'], ['change', 'Rates and equilibrium'], ['react', 'Acids, bases and electrochemistry']] }],
 lessons: [
 { id: 'newton', topic: 'mech', t: 'Newton’s laws', q: 'If the forces balance, why is it still moving?',
   short: String.raw`Forces do not cause movement. A <mark>net force</mark> causes a <mark>change</mark> in movement.`,
