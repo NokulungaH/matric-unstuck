@@ -7,7 +7,7 @@ Matric (Grade 12, CAPS) Mathematics, CAT and Physical Sciences explained in plai
 - `js/maths.js`, `js/cat.js`, `js/science.js`: all lessons
 - `js/widgets.js`: the interactive pictures
 - `js/app.js`: pages, search, quizzes and the word list (`WORDS`)
-- `sw.js`: keeps an offline copy. Raise the number in `unstuck-5` when files are added or removed.
+- `sw.js`: keeps an offline copy. Raise the number in `unstuck-6` when files are added or removed.
 - `vendor/katex/`: draws the maths (MIT licence). Fonts in `assets/fonts/` use the SIL Open Font License.
 
 ## Add a subject
